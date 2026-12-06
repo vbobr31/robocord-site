@@ -10,6 +10,6 @@
 /assets/basebot-cart.glb
   ! Cache-Control
   Cache-Control: public, max-age=3600, must-revalidate
-/assets/basebot-cart-preview.png
+/assets/basebot-cart-preview.webp
   ! Cache-Control
   Cache-Control: public, max-age=3600, must-revalidate

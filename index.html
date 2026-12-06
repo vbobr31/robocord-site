@@ -722,14 +722,14 @@ input[type="checkbox"],input[type="radio"]{accent-color:var(--brand)}
 </style>
 <style>
 /* Public home: one persistent scene, ordinary scroll, accessible HTML content. */
-.rc-story{position:relative;overflow:clip;background:#0b1725!important;color:#f4f7fc}
-.rc-story .story-stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#0b1725;pointer-events:none;z-index:0}
+.rc-story{position:relative;overflow:clip;background:#123657!important;color:#f4f7fc}
+.rc-story .story-stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#173b60;pointer-events:none;z-index:0}
 .rc-story .story-canvas,.rc-story .story-fallback{position:absolute;inset:0;width:100%;height:100%;display:block}
 .rc-story .story-fallback{object-fit:cover;transition:opacity .5s ease}
 .rc-story .story-stage.story-live .story-fallback{opacity:0}
 .rc-story .story-cart-preview{position:absolute;left:55%;top:50%;width:min(42vw,650px);height:auto;transform:translate(-50%,-50%);filter:drop-shadow(0 25px 26px #06111d70);pointer-events:none;transition:opacity .5s}
 .rc-story .story-stage.story-cart-ready .story-cart-preview{opacity:0}
-.rc-story .story-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#081421fa 0%,#081421e8 34%,#08142199 49%,transparent 74%);pointer-events:none}
+.rc-story .story-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07172bd9 0%,#0b2440b8 30%,#10385b45 51%,transparent 74%);pointer-events:none}
 .rc-story .story-chapters{position:relative;z-index:1;margin-top:-100svh}
 .rc-story .story-beat{box-sizing:border-box;min-height:100svh;display:flex;align-items:center;padding:clamp(110px,14vh,170px) clamp(28px,7vw,110px) 90px;background:transparent}
 .rc-story .story-beat.story-right{justify-content:flex-end;background:transparent}
@@ -755,6 +755,7 @@ html[data-home-theme=light] .rc-story .story-action.primary{color:#fff;backgroun
 @media(max-width:760px){.rc-story .story-stage{height:100svh}.rc-story .story-fallback{height:58svh;object-position:65% 20%}.rc-story .story-beat,.rc-story .story-beat.story-right{min-height:100svh;align-items:flex-end;justify-content:flex-start;padding:50svh 22px 72px;background:linear-gradient(0deg,#081421 0%,#081421e9 43%,transparent 82%)}.rc-story .story-copy{width:100%;max-width:550px}.rc-story .story-copy h1,.rc-story .story-copy h2{font-size:clamp(33px,8vw,50px)}.rc-story .story-description{font-size:16px}.rc-story .story-actions{margin-top:24px}.rc-story .story-action{min-height:46px}.rc-story .story-scroll{margin-top:20px}html[data-home-theme=light] .rc-story .story-beat,html[data-home-theme=light] .rc-story .story-beat.story-right{background:linear-gradient(0deg,#eaf1fa 0%,#eaf1faec 45%,transparent 83%)}}
 @media(prefers-reduced-motion:reduce){.rc-story .story-fallback,.rc-story .story-action{transition:none!important}.rc-story .story-action:hover{transform:none}}
 @media(max-width:760px){.rc-story .story-cart-preview{left:50%;top:26%;width:min(82vw,410px)}.rc-story .story-stage::after{background:linear-gradient(0deg,#081421 0%,#081421db 29%,transparent 66%)}.rc-story .story-beat,.rc-story .story-beat.story-right{background:transparent!important}html[data-home-theme=light] .rc-story .story-stage::after{background:linear-gradient(0deg,#eaf1fa 0%,#eaf1fadd 29%,transparent 66%)}}
+.quiz-question{border:1px solid #6f96bf66;border-radius:12px;padding:14px 18px;margin:12px 0}.quiz-question legend{font-weight:700;padding:0 6px}.quiz-option{display:flex;align-items:flex-start;gap:10px;padding:8px 0;cursor:pointer}.rc-quiz form{user-select:none;-webkit-user-select:none}.rc-quiz form input{user-select:none}
 </style>
 <style>
 @font-face {
@@ -932,5 +933,5 @@ html[data-home-theme=light] .rc-story .story-action.primary{color:#fff;backgroun
 <script src="./assets/script-10-985b4e175cfc.js" defer></script>
 <script src="./assets/script-11-fdb29ec6df51.js" defer></script>
 <script src="./assets/script-12-7dd55be1abbc.js" defer></script>
-<script src="./assets/script-13-7bad2593ab8d.js" defer></script>
+<script src="./assets/script-13-e18af357a436.js" defer></script>
 </body></html>

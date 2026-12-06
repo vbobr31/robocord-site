@@ -1,0 +1,79 @@
+RoboCord EV3 45544 geometry credits
+
+Geometry: LDraw Parts Library, https://library.ldraw.org/
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Conversion: LDraw units (0.4 mm) to self-contained GLB, no geometry simplification.
+Inventory source: https://brickset.com/inventories/45544-1
+
+3705 — CROSS AXLE 4M — James Jessiman — https://library.ldraw.org/library/official/parts/3705.dat
+3706 — CROSS AXLE 6M — James Jessiman — https://library.ldraw.org/library/official/parts/3706.dat
+3707 — CROSS AXLE 8M — James Jessiman — https://library.ldraw.org/library/official/parts/3707.dat
+3708 — CROSS AXLE 12M — James Jessiman — https://library.ldraw.org/library/official/parts/3708.dat
+3737 — CROSS AXLE 10M — James Jessiman — https://library.ldraw.org/library/official/parts/3737.dat
+2780 — CONNECTOR PEG W. FRICTION — Guy Vivan [guyvivan] — https://library.ldraw.org/library/official/parts/2780.dat
+32523 — TECHNIC 3M BEAM — Tim Gould [timgould] — https://library.ldraw.org/library/official/parts/32523.dat
+41678 — TECHNIC CROSS BLOCK/FORK 2X2 — Orion Pobursky [OrionP] — https://library.ldraw.org/library/official/parts/41678.dat
+32270 — DOUBLE CONICAL WHEEL Z12 1M — Marc Klein [marckl] — https://library.ldraw.org/library/official/parts/32270.dat
+45590 — DAMPER 2M — Guy Vivan [guyvivan] — https://library.ldraw.org/library/official/parts/45590.dat
+32498 — DOUBLE CONICAL WHEEL Z36 — Ross Crawford [rosco] — https://library.ldraw.org/library/official/parts/32498.dat
+64392 — LEFT PANEL 5X11 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/64392.dat
+64682 — RIGHT PANEL 5X11 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/64682.dat
+60484 — T-BEAM 3X3 W/HOLE Ã˜4.8 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/60484.dat
+87086 — RIGHT PANEL 3X5 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/87086.dat
+87080 — LEFT PANEL 3X5 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/87080.dat
+57519 — Sprocket, ø40,7 — Donald Sutter [technog] — https://library.ldraw.org/library/official/parts/57519.dat
+2815 — TYRE FOR WEDGE-BELT WHEEL — James Jessiman — https://library.ldraw.org/library/official/parts/2815.dat
+41897 — TYRE LOW WIDE Ø56 X 28 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/41897.dat
+11145 — EV3 CABLE 250 MM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/11145.dat
+11146 — EV3 CABLE 350 MM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/11146.dat
+11147 — EV3 CABLE 500 MM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/11147.dat
+61408 — 2X1X3 STEERING KNUCKLE ARM — Massimo Maso [Sirio] — https://library.ldraw.org/library/official/parts/61408.dat
+18575 — DOUBLE CONICAL WHEEL Z20 1M — Merlijn Wissink [legolijntje] — https://library.ldraw.org/library/official/parts/18575.dat
+6589 — CONICAL WHEEL Z12 — Jeroen Ottens [JeroenOttens] — https://library.ldraw.org/library/official/parts/6589.dat
+6562 — CONNECTOR PEG/CROSS AXLE — Michael Heidemann [mikeheide] — https://library.ldraw.org/library/official/parts/6562.dat
+39888 — 3M CONNECTOR PEG — Jens Brühl [jb70] — https://library.ldraw.org/library/official/parts/39888.dat
+43093 — CONN.BUSH W.FRIC./CROSSALE — Donald Sutter [technog] — https://library.ldraw.org/library/official/parts/43093.dat
+6558 — CONNECTOR PEG W. FRICTION 3M — James Jessiman — https://library.ldraw.org/library/official/parts/6558.dat
+32054 — 2M FRIC. SNAP W/CROSS HOLE — Guy Vivan [guyvivan] — https://library.ldraw.org/library/official/parts/32054.dat
+32062 — 2M CROSS AXLE W. GROOVE — Steve Bliss [sbliss] — https://library.ldraw.org/library/official/parts/32062.dat
+59443 — CROSS AXLE, EXTENSION, 2M — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/59443.dat
+44809 — HTO  V BEAM 90 DEGR. — Guy Vivan [guyvivan] — https://library.ldraw.org/library/official/parts/44809.dat
+55013 — CROSS AXLE 8M WITH END STOP — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/55013.dat
+10928 — GEAR WHEEL T=8, M=1 — Daniele Benedettelli [benedettelli] — https://library.ldraw.org/library/official/parts/10928.dat
+87083 — CROSS AXLE 4M WITH END STOP — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/87083.dat
+24505 — GEAR WHEEL Z24 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/24505.dat
+99455 — MS-EV3, MEDIUM MOTOR — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/99455.dat
+32073 — CROSS AXLE 5M — Magnus Forsberg [MagFors] — https://library.ldraw.org/library/official/parts/32073.dat
+32316 — TECHNIC 5M BEAM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/32316.dat
+32526 — TECHNIC ANG. BEAM 3X5 90 DEG. — Jonathan P. Brown — https://library.ldraw.org/library/official/parts/32526.dat
+44294 — CROSS AXLE 7M — Magnus Forsberg [MagFors] — https://library.ldraw.org/library/official/parts/44294.dat
+3673 — CONNECTOR PEG — James Jessiman — https://library.ldraw.org/library/official/parts/3673.dat
+4519 — CROSS AXLE 3M — James Jessiman — https://library.ldraw.org/library/official/parts/4519.dat
+32524 — TECHNIC 7M BEAM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/32524.dat
+57585 — 3-BRANCH CROSS AXLE W/CROSS H. — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/57585.dat
+41239 — TECHNIC 13M BEAM — Guy Vivan [guyvivan] — https://library.ldraw.org/library/official/parts/41239.dat
+60485 — CROSS AXLE 9M — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/60485.dat
+64179 — BEAM FRAME 5X7 Ã˜ 4.85 — Santeri Piippo [arezey] — https://library.ldraw.org/library/official/parts/64179.dat
+64178 — BEAM H. FRAME 5X11 Ã˜4.85 — Santeri Piippo [arezey] — https://library.ldraw.org/library/official/parts/64178.dat
+64290 — TECHNIC 11M BEAM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/64290.dat
+94925 — GEAR WHEEL Z16 — J.C. Tchang [tchang] — https://library.ldraw.org/library/official/parts/94925.dat
+99009 — LOWER PART FOR TURNTABLE z28 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/99009.dat
+95656 — MS-EV3 RECHARGEA. BATTERY — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/95656.dat
+64289 — TECHNIC 9M BEAM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/64289.dat
+29219 — TUBE, W/ DOUBLE 4.85 HOLE — [PTadmin] — https://library.ldraw.org/library/official/parts/29219.dat
+32905 — WORM GEAR, 2 MODULE, FOR GEAR WHEEL — Santeri Piippo [arezey] — https://library.ldraw.org/library/official/parts/32905.dat
+34432 — GEAR WHEEL 40T — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/34432.dat
+99380 — MS-EV3, GYRO SENSOR — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/99380.dat
+95648 — MS-EV3, TOUCH SENSOR — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/95648.dat
+95650 — MS-EV3, SENSOR, COLOUR — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/95650.dat
+65489 — BEAM 3 MODULE W/ 4 SNAP — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/65489.dat
+95652 — MS-EV3, ULTRASONIC SENSOR — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/95652.dat
+49130 — Angular beam 90degr. w.4 snaps — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/49130.dat
+44874 — DOUBLE BUSH 3M Ã˜4.9 — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/44874.dat
+13670 — CROSSAXLE 3M WITH KNOB — Rolf Osterthun [Rolf] — https://library.ldraw.org/library/official/parts/13670.dat
+99948 — STEEL BALL — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/99948.dat
+64871 — TECHNIC 15M BEAM — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/64871.dat
+95658 — MS-EV3, LARGE MOTOR — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/95658.dat
+95646 — MS-EV3, POWER BRICK — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/95646.dat
+41486 — DOUBLE ANGULAR BEAM 3X7 45Â° — [PTadmin] — https://library.ldraw.org/library/official/parts/41486.dat
+48267 — BION. EYE — Philippe Hurbain [Philo] — https://library.ldraw.org/library/official/parts/48267.dat
