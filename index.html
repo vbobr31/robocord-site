@@ -850,9 +850,10 @@ table tbody tr:hover,.tbl tbody tr:hover{background:color-mix(in srgb,var(--grid
 .plan>.bar,.plan>a.btn,.plan>div:last-child,.plan>p.hint:last-child{margin-top:auto;padding-top:8px}
 /* Mobile QA fixes: #tasks filters/grid, #v-sim #mRun clearance, #home header width, scroll-margin-top */
 h1,h2,h3,h4,section[id],details[id]{scroll-margin-top:calc(var(--rc-header-height,76px) + 16px)}
-body.presentation-home .top,body.presentation-home .top .wrap{box-sizing:border-box;width:100%;max-width:100%}
+body.presentation-home .top,body.presentation-home .top .wrap{box-sizing:border-box;width:100%;max-width:100%;margin-inline:0!important}
 @media(max-width:760px){
  #v-sim{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))!important}
+ body:has(#v-sim:not([hidden])) #siteFoot{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!important}
  .ts-filters{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
  .ts-filter{min-width:0!important}
  .ts-filter select{width:100%!important;min-width:0!important;box-sizing:border-box}
