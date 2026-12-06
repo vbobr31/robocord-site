@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoboCord — проверка</title>
+<style>html{color-scheme:light dark}body{margin:8px;font:14px system-ui;color:#dce7f7;background:#152338}#status{margin-top:8px}</style>
+<div id="widget"></div>
+<div id="status" role="status">Подтвердите, что вы человек.</div>
+<script>
+function ready(){
+  turnstile.render('#widget',{
+    sitekey:'0x4AAAAAAGim6TSfZ65rQHkz',
+    action:'account',
+    callback:token=>parent.postMessage({kind:'robocord-captcha',token},'*'),
+    'error-callback':()=>document.getElementById('status').textContent='Проверка не загрузилась. Повторите попытку.'
+  });
+}
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=ready&amp;render=explicit" async defer></script>
+</html>
