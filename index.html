@@ -767,6 +767,99 @@ html[data-home-theme=light] body.presentation-home .nav-primary a:hover{backgrou
 .org-box input[name="code"]{min-width:min(260px,100%);flex:1 1 240px}
 .foot-social a,.foot-legal a{color:var(--ink2)!important}
 .foot-social a:hover,.foot-legal a:hover{color:var(--brand)!important}
+/* Round 2 Workspace Craft: footer, simulator, tasks, courses, quizzes, tables, maps, plans */
+#siteFoot{background:var(--surface);border-top:1px solid var(--line);padding:24px 0 28px;margin-top:44px}
+.footin{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
+.foot-brand{display:grid;gap:4px}.foot-copy{margin:0;font-size:14px;color:var(--ink)}
+.foot-mail{margin:0}
+.socs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.socl{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--bg)!important;border:1px solid var(--line)!important;color:var(--ink)!important;text-decoration:none;font:700 11px/1 ui-monospace,Menlo,monospace;transition:border-color .15s,color .15s,background .15s}
+.socl:not(.empty):hover{border-color:var(--brand)!important;color:var(--brand)!important;background:var(--grid)!important}
+.socl.empty{border-style:dashed!important;opacity:.55;color:var(--ink2)!important;cursor:default}
+.foot-legal{margin-top:16px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.cppwrap{border:1px solid var(--line)!important;border-radius:16px!important;background:var(--surface)!important;transition:border-color var(--control-speed),box-shadow var(--control-speed)}
+.cppwrap:focus-within{border-color:var(--brand)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 16%,transparent)}
+#cppGut{background:var(--bg);border-right:1px solid var(--line);padding:12px 8px 12px 0;font-variant-numeric:tabular-nums}
+#cppEd{width:100%;height:100%;min-height:0;font-size:13.5px;line-height:1.6}
+#cppEd:focus-visible{outline:none}
+.cpphelp{background:var(--surface);border-radius:12px;padding:10px 14px}
+.sim-zoom{display:inline-flex;gap:4px}.sim-zoom .btn.sm{min-width:34px;padding:6px 8px}
+.sim-viewbar{justify-content:space-between;margin-top:8px}
+.hud span{background:color-mix(in srgb,var(--surface) 84%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-variant-numeric:tabular-nums;box-shadow:0 1px 4px color-mix(in srgb,var(--ink) 8%,transparent)}
+.sensors span{font-variant-numeric:tabular-nums;color:var(--ink)}
+.joytoggle,.fsbtn{border:1px solid var(--line)!important;border-radius:10px!important;background:color-mix(in srgb,var(--surface) 88%,transparent)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 8px color-mix(in srgb,var(--ink) 10%,transparent)}
+.ts-card,.ts-prog{background:var(--surface);border:1px solid var(--line)!important;border-radius:14px;padding:14px 18px;box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)}
+.ts-card b{font-variant-numeric:tabular-nums;line-height:1.15}
+.ts-prog{flex:1 1 220px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.ts-prog-head{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--ink2)}
+.ts-prog-head b{font-family:var(--f-display);font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+.ts-bar{height:10px;border:1px solid color-mix(in srgb,var(--line) 70%,transparent);align-self:stretch}
+.ts-bar i{background:linear-gradient(90deg,var(--brand),color-mix(in srgb,var(--brand) 65%,var(--ok)));transition:width .3s ease}
+.ts-top{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%}
+.ts-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;margin-top:auto;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--line) 65%,transparent)}
+.ts-pt{margin-top:0!important;padding-top:0!important}
+.ts-t.done .ts-pt{color:var(--ok)}
+.ts-lv{color:var(--brand)!important;letter-spacing:2px;font-size:12px}
+.ai-table .ai-me{box-shadow:inset 3px 0 var(--brand)}
+.ai-table td:first-child,.ai-table td:nth-child(4),.ai-table td:last-child,.ts-tab td:first-child,.ts-tab td:nth-child(n+5){font-variant-numeric:tabular-nums}
+.mods>.btn{justify-self:start}
+.course-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.course-top .crumbs{margin:0}
+.ccard{border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent);transition:border-color var(--control-speed),transform var(--control-speed),box-shadow var(--control-speed)}
+.ccard:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:0 6px 18px color-mix(in srgb,var(--brand) 10%,transparent)}
+.cauthor{margin-top:auto;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--line) 65%,transparent);font-size:13px}
+.ctocbox{max-width:78ch;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)}
+.ctoc li{padding:3px 0;line-height:1.45}.ctoc a{text-decoration:none}.ctoc a:hover{color:var(--brand);text-decoration:underline}
+.cbody{gap:16px}
+.cbody .lesson{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.5vw,26px);box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)}
+.cbody .lesson:last-child{border:1px solid var(--line)}
+.lesson h4{font-family:var(--f-display);font-size:17px;line-height:1.35;margin:0 0 12px}
+.lesson dl{grid-template-columns:126px minmax(0,1fr);gap:12px 18px}
+.lesson dt{font-size:11.5px;letter-spacing:.06em;font-weight:600}
+.lesson dd,.rc-view p,.rc-view li{max-width:68ch;line-height:1.65}
+.rc-quiz .pcard{display:grid!important;gap:14px;border-left:1px solid var(--line)!important}
+.rc-quiz .authf.wide{border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+.quiz-question{border:1px solid var(--line)!important;border-radius:14px!important;padding:16px 18px!important;margin:0!important;background:var(--bg)!important}
+.quiz-question legend{float:left;width:100%;padding:0!important;margin:0 0 12px!important;font-weight:600;font-size:15.5px;line-height:1.45;color:var(--ink)}
+.quiz-question legend+*{clear:both}
+.quiz-option{display:flex;align-items:flex-start;gap:10px;padding:10px 12px!important;margin-top:6px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer;transition:border-color .15s,background .15s}
+.quiz-option:hover{border-color:var(--brand)}
+.quiz-option:has(input:checked){border-color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,var(--surface))}
+.scroll,.tbl-wrap{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow-x:auto}
+table th,.tbl th{background:color-mix(in srgb,var(--bg) 70%,var(--surface));font-family:ui-monospace,Menlo,monospace;font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);padding:10px 14px;white-space:nowrap}
+table td,.tbl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+table tbody tr:last-child td,.tbl tbody tr:last-child td{border-bottom:0}
+table tbody tr:hover,.tbl tbody tr:hover{background:color-mix(in srgb,var(--grid) 50%,transparent)}
+.pcard{border-left:4px solid var(--brand)!important;border-radius:16px}
+.srow{background:var(--surface);border-radius:12px;padding:12px 16px;transition:border-color var(--control-speed)}
+.srow:hover{border-color:var(--brand)}
+.stat{border-radius:16px;box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)}
+.stat b{font-variant-numeric:tabular-nums;line-height:1.15;margin-bottom:4px}
+.mgrid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px}
+.mcard{display:flex!important;flex-direction:column!important;gap:8px;padding:14px;border-radius:16px;box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent);transition:border-color var(--control-speed),transform var(--control-speed),box-shadow var(--control-speed)}
+.mthumb{aspect-ratio:2/1;object-fit:contain;border-radius:10px}
+.mcard .bar{margin-top:auto;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+@media(hover:hover) and (pointer:fine){.mcard:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:0 6px 18px color-mix(in srgb,var(--brand) 10%,transparent)}}
+.plan-now{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:15px;margin-bottom:8px}
+.plans{margin:16px 0 24px;gap:16px}
+.plan{display:flex!important;flex-direction:column!important;gap:12px;padding:24px 22px;border-radius:18px;box-shadow:0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)}
+.plan-price{font-family:var(--f-display);font-size:clamp(26px,2.5vw,32px);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.plan ul{list-style:none;padding:0;gap:8px}
+.plan ul li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.5}
+.plan ul li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
+.plan>.bar,.plan>a.btn,.plan>div:last-child,.plan>p.hint:last-child{margin-top:auto;padding-top:8px}
+/* Mobile QA fixes: #tasks filters/grid, #v-sim #mRun clearance, #home header width, scroll-margin-top */
+h1,h2,h3,h4,section[id],details[id]{scroll-margin-top:calc(var(--rc-header-height,76px) + 16px)}
+body.presentation-home .top,body.presentation-home .top .wrap{box-sizing:border-box;width:100%;max-width:100%}
+@media(max-width:760px){
+ #v-sim{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))!important}
+ .ts-filters{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .ts-filter{min-width:0!important}
+ .ts-filter select{width:100%!important;min-width:0!important;box-sizing:border-box}
+ .ts-search{grid-column:1/-1!important;display:flex!important;width:100%!important;min-width:0!important;gap:8px!important}
+ .ts-search input{flex:1 1 auto!important;min-width:0!important;width:100%!important}
+ .ts-grid{grid-template-columns:minmax(0,1fr)!important}
+}
 </style>
 
 <style>
@@ -970,7 +1063,7 @@ html[data-home-theme=light] .rc-story .story-rail button[aria-current="true"]{ba
 <div class="mtabs" id="mTabs" role="tablist"><button type="button" data-p="prog">Программа</button><button type="button" data-p="3d">3D</button><button type="button" data-p="field">Поле</button><button type="button" data-p="robot">Робот</button></div>
 <div class="simgrid" style="margin-top:20px">
 <div class="simL">
-<div class="bar" style="margin:0 0 8px"><span class="seg" id="modeSeg" role="group" aria-label="Язык программы"><button type="button" data-m="blocks" aria-pressed="true">Блоки</button><button type="button" data-m="js" aria-pressed="false">JavaScript</button><button type="button" data-m="cpp" aria-pressed="false">C++</button><button type="button" data-m="arduino" aria-pressed="false">Arduino</button></span><span class="sp"></span><button class="btn sm" id="bEx" type="button">Пример</button><button class="btn sm ghost" id="bToCpp" type="button">Блоки → C++</button><button class="btn sm pri" id="bArduino" type="button" hidden>Arduino · компиляция</button><button class="btn sm ghost" id="bClr" type="button">Очистить</button><button class="btn sm ghost" id="bZout" type="button" aria-label="Уменьшить">−</button><button class="btn sm ghost" id="bZin" type="button" aria-label="Увеличить">+</button></div>
+<div class="bar" style="margin:0 0 8px"><span class="seg" id="modeSeg" role="group" aria-label="Язык программы"><button type="button" data-m="blocks" aria-pressed="true">Блоки</button><button type="button" data-m="js" aria-pressed="false">JavaScript</button><button type="button" data-m="cpp" aria-pressed="false">C++</button><button type="button" data-m="arduino" aria-pressed="false">Arduino</button></span><span class="sp"></span><button class="btn sm" id="bEx" type="button">Пример</button><button class="btn sm ghost" id="bToCpp" type="button">Блоки → C++</button><button class="btn sm pri" id="bArduino" type="button" hidden>Arduino · компиляция</button><button class="btn sm ghost" id="bClr" type="button">Очистить</button><span class="sim-zoom"><button class="btn sm ghost" id="bZout" type="button" aria-label="Уменьшить">−</button><button class="btn sm ghost" id="bZin" type="button" aria-label="Увеличить">+</button></span></div>
 <div id="blockly" aria-label="Редактор блоков"></div><div id="cppBox" hidden></div>
 <p class="hint" id="blHint">Перетаскивайте блоки из палитры слева. Блок «когда программа запущена» начинает программу. Во время работы подсвечивается выполняемый блок.</p>
 <div class="bar"><button class="btn sm" id="bSaveSol" type="button">Сохранить решение</button><button class="btn sm ghost" id="bSaveFile" type="button">Сохранить файл</button><button class="btn sm ghost" id="bOpenFile" type="button">Открыть файл</button></div>
@@ -978,8 +1071,10 @@ html[data-home-theme=light] .rc-story .story-rail button[aria-current="true"]{ba
 <div class="simR">
 <div class="stage" id="stage"><canvas id="cv" aria-label="3D-поле с роботом"></canvas><button class="joytoggle" id="bJoy" type="button" aria-pressed="false">Джойстик</button><div class="joypanel" id="joyPanel" hidden><div class="joyhead"><span class="seg" id="joyMode" role="group" aria-label="Режим пульта"><button type="button" data-j="sim" aria-pressed="true">3D</button><button type="button" data-j="robot" data-only="app">Робот</button></span><button class="joystop" id="joyStop" type="button">СТОП</button><button class="joyx" id="joyX" type="button" aria-label="Закрыть джойстик (Esc)" title="Закрыть джойстик (Esc)">×</button></div><div class="joystate" id="joyState">Управление 3D-роботом</div><div class="joymain"><div class="joypad" id="joyPad" role="application" aria-label="Джойстик управления роботом"><div class="joycross"></div><div class="joyknob" id="joyKnob"></div></div><div class="joyside"><button class="btn sm" id="joyOpen" type="button">Открыть<br>клешню</button><button class="btn sm" id="joyClose" type="button">Закрыть<br>клешню</button><button class="btn sm" id="joyLiftUp" type="button" aria-label="Удерживайте для подъёма клешни">Поднять<br>клешню</button><button class="btn sm" id="joyLiftDown" type="button" aria-label="Удерживайте для опускания клешни">Опустить<br>клешню</button></div></div><label class="joyspeed">Мощность <input id="joySpeed" type="range" min="20" max="100" value="70"><span id="joySpeedVal">70%</span></label><div class="joyhint">На ПК: стрелки или WASD, пробел — стоп. Подъём: удерживайте R, опускание — F.</div></div><button class="fsbtn" id="bFs" type="button" title="3D на весь экран">На весь экран</button><div class="fsbar"><button class="btn pri sm" id="fsRun" type="button">Вывести в 3D</button><button class="btn sm" id="fsStop" type="button" disabled>Стоп</button><button class="btn sm" id="fsReset" type="button">Сброс</button><button class="btn sm ghost" id="fsExit" type="button">Свернуть</button></div><div class="hud"><span id="hTime">время 0.0 с</span><span id="hTry">попыток 0</span><span id="hHit">касаний: 0</span><span id="hSay"></span></div></div>
 <div class="sensors" id="sensRow"></div>
-<div class="bar">
+<div class="bar sim-transport">
 <button class="btn pri" id="bRun" type="button">Вывести в 3D</button><button class="btn" id="bConn" type="button" data-only="app">Подключить робота</button><button class="btn pri" id="bRunHw" type="button" disabled data-only="app">Запустить на роботе</button><button class="btn" id="bStop" type="button" disabled>Стоп</button><button class="btn" id="bReset" type="button">Сброс</button>
+</div>
+<div class="bar sim-viewbar">
 <span class="seg" id="spd" role="group" aria-label="Скорость"><button type="button" data-s="1" aria-pressed="true">×1</button><button type="button" data-s="2" aria-pressed="false">×2</button><button type="button" data-s="4" aria-pressed="false">×4</button><button type="button" data-s="8" aria-pressed="false">×8</button></span>
 <span class="seg" id="cam" role="group" aria-label="Камера"><button type="button" data-c="free" aria-pressed="true">Обзор</button><button type="button" data-c="top" aria-pressed="false">Сверху</button><button type="button" data-c="follow" aria-pressed="false">За роботом</button></span>
 </div>
@@ -1038,5 +1133,5 @@ html[data-home-theme=light] .rc-story .story-rail button[aria-current="true"]{ba
 <script src="./assets/script-10-985b4e175cfc.js" defer></script>
 <script src="./assets/script-11-fdb29ec6df51.js" defer></script>
 <script src="./assets/script-12-7dd55be1abbc.js" defer></script>
-<script src="./assets/script-13-8f64d2443dfa.js" defer></script>
+<script src="./assets/script-13-a58689f3346e.js" defer></script>
 </body></html>
