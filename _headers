@@ -1,0 +1,15 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/basebot-cart.glb
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, must-revalidate
+/assets/basebot-cart-preview.png
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, must-revalidate

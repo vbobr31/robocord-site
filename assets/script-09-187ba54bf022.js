@@ -1,0 +1,1 @@
+RC_BLOCKLY_LOCALES.en={...Blockly.Msg};Object.assign(Blockly.Msg,RC_BLOCKLY_LOCALES.ru);

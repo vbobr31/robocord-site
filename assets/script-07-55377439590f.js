@@ -1,0 +1,1 @@
+window.RC_BLOCKLY_LOCALES={ru:{...Blockly.Msg}};
