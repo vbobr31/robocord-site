@@ -866,9 +866,27 @@ body.presentation-home .top,body.presentation-home .top .wrap{box-sizing:border-
 #modeSeg button{padding:6px 10px;font-size:13px}
 #v-sim .simL>.bar:first-child .btn.sm{padding:6px 10px;font-size:13px}
 .blocklyToolboxDiv{padding-left:4px!important}
-.dls .dl{justify-content:flex-start!important}
-.dls .dl>b{margin-bottom:auto;padding-bottom:10px}
-.dls .dl>.btn{margin-top:0!important}
+.dl-head{margin-top:34px;display:grid;gap:6px}.dl-head h2{margin:0}
+.dls{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))!important;gap:16px!important;margin-top:16px!important}
+.dls .dl{position:relative;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;gap:12px!important;padding:18px!important;border-radius:18px!important;background:var(--surface)!important;border:1px solid var(--line)!important;box-shadow:0 2px 8px color-mix(in srgb,var(--ink) 5%,transparent);transition:transform var(--control-speed),border-color var(--control-speed),box-shadow var(--control-speed)}
+.dls .dl:hover{border-color:color-mix(in srgb,var(--brand) 55%,var(--line));box-shadow:0 8px 24px color-mix(in srgb,var(--brand) 10%,transparent)}
+.dls .dl.dl-rec{border-color:var(--brand)!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--brand) 30%,transparent),0 8px 24px color-mix(in srgb,var(--brand) 12%,transparent)}
+.dl-top{display:flex;align-items:center;gap:12px}
+.dl-ico{width:44px;height:44px;flex:0 0 44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--brand) 12%,var(--surface));color:var(--brand);border:1px solid color-mix(in srgb,var(--brand) 22%,transparent)}
+.dl-title{display:grid;gap:2px;min-width:0}
+.dl-title b{font-size:16px;line-height:1.25;color:var(--ink)}
+.dl-sub{font-size:13px;color:var(--ink2)}
+.dl-rec-tag{margin-left:auto;align-self:flex-start;padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:700;background:color-mix(in srgb,var(--brand) 15%,var(--surface));color:var(--brand);white-space:nowrap}
+.dl-meta{display:flex;gap:8px;flex-wrap:wrap}
+.dl-badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:8px;font-family:var(--f-mono);font-size:12px;font-weight:600;background:var(--code);color:var(--ink2);border:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
+.dl-desc{margin:0;font-size:14px;line-height:1.5;color:var(--ink2);flex:1 1 auto}
+.dls .dl .dl-btn{margin-top:auto!important;width:100%;justify-content:center;gap:8px}
+.dl-how{border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent);padding-top:10px}
+.dl-how summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--ink2);list-style:none;display:flex;align-items:center;justify-content:space-between}
+.dl-how summary::-webkit-details-marker{display:none}
+.dl-how summary::after{content:"▾";font-size:12px;opacity:.75;transition:transform .2s}
+.dl-how[open] summary::after{transform:rotate(180deg)}
+.dl-how p{margin:8px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink2)}
 #planRoot .authf.wide{max-width:100%!important;width:100%!important;box-sizing:border-box}
 .pcard{border-left:1px solid var(--line)!important;box-shadow:inset 4px 0 0 0 var(--brand),0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)!important;overflow:hidden}
 /* Seamless landing-to-header & landing-to-footer blend on #home */
@@ -1163,5 +1181,5 @@ html[data-home-theme=light] .rc-story .story-rail button[aria-current="true"]{ba
 <script src="./assets/script-10-985b4e175cfc.js" defer></script>
 
 <script src="./assets/script-12-7dd55be1abbc.js" defer></script>
-<script src="./assets/script-13-5f5ac2555090.js" defer></script>
+<script src="./assets/script-13-47fe63ad0a81.js" defer></script>
 </body></html>
