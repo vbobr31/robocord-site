@@ -871,6 +871,22 @@ body.presentation-home .top,body.presentation-home .top .wrap{box-sizing:border-
 .dls .dl>.btn{margin-top:0!important}
 #planRoot .authf.wide{max-width:100%!important;width:100%!important;box-sizing:border-box}
 .pcard{border-left:1px solid var(--line)!important;box-shadow:inset 4px 0 0 0 var(--brand),0 1px 3px color-mix(in srgb,var(--ink) 5%,transparent)!important;overflow:hidden}
+/* Seamless landing-to-footer blend on #home */
+body.presentation-home #siteFoot{margin-top:0!important;border-top:0!important;background:linear-gradient(180deg,#142f4c 0%,#0d1f35 100%)!important;color:#c9d8eb;padding-top:32px}
+body.presentation-home #siteFoot .foot-copy{color:#eef4ff}
+body.presentation-home #siteFoot .foot-mail,body.presentation-home #siteFoot .foot-legal a{color:#a8bdd8!important}
+body.presentation-home #siteFoot .foot-legal{border-top-color:rgba(145,185,233,.18)!important}
+body.presentation-home #siteFoot .socl{background:rgba(16,41,67,.55)!important;border-color:rgba(145,185,233,.28)!important;color:#d6e6fa!important}
+html[data-home-theme=light] body.presentation-home #siteFoot{background:linear-gradient(180deg,#E6EEF7 0%,#d7e4f2 100%)!important;color:#1E3A5A}
+html[data-home-theme=light] body.presentation-home #siteFoot .foot-copy{color:#0F213B}
+html[data-home-theme=light] body.presentation-home #siteFoot .foot-mail,html[data-home-theme=light] body.presentation-home #siteFoot .foot-legal a{color:#325073!important}
+html[data-home-theme=light] body.presentation-home #siteFoot .foot-legal{border-top-color:rgba(15,33,59,.12)!important}
+html[data-home-theme=light] body.presentation-home #siteFoot .socl{background:rgba(255,255,255,.72)!important;border-color:rgba(20,89,217,.22)!important;color:#173966!important}
+@media(max-width:760px){
+ body.presentation-home .top{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(14,32,54,.96)!important}
+ html[data-home-theme=light] body.presentation-home .top{background:rgba(230,238,247,.96)!important}
+ .hud span,.joytoggle,.fsbtn{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+}
 </style>
 
 <style>
@@ -941,15 +957,15 @@ html[data-home-theme=light] .rc-story .story-rail button{background:rgba(15,33,5
 html[data-home-theme=light] .rc-story .story-rail button[aria-current="true"]{background:#1459D9}
 @media(max-width:960px){.rc-story .story-rail{display:none}.rc-story .story-copy{width:min(62%,570px)}.rc-story .story-copy h1,.rc-story .story-copy h2{font-size:clamp(33px,5vw,58px)}}
 @media(max-width:760px){
+ html.presentation-scroll{scroll-snap-type:none}
  .rc-story .story-stage{height:100svh}
- .rc-story .story-fallback{height:58svh;object-position:65% 20%}
- .rc-story .story-cart-preview{left:50%;top:26%;width:min(82vw,410px)}
- .rc-story .story-stage::after{background:linear-gradient(0deg,#081421 0%,#081421e6 36%,transparent 72%)}
- html[data-home-theme=light] .rc-story .story-stage::after{background:linear-gradient(0deg,#E6EEF7 0%,#E6EEF7eb 38%,transparent 74%)}
- .rc-story .story-beat,.rc-story .story-beat.story-right{min-height:100svh;align-items:flex-end;justify-content:flex-start;padding:48svh 20px 72px;background:transparent}
- .rc-story .story-beat.story-right .story-copy{background:transparent;backdrop-filter:none;border:0;padding:0;box-shadow:none}
+ .rc-story .story-fallback{height:100%;object-position:center}
+ .rc-story .story-cart-preview{left:50%;top:26%;width:min(78vw,380px)}
+ .rc-story .story-stage::after{background:linear-gradient(0deg,#142f4c 0%,#142f4ce8 40%,#142f4c66 64%,transparent 82%)}
+ html[data-home-theme=light] .rc-story .story-stage::after{background:linear-gradient(0deg,#E6EEF7 0%,#E6EEF7ee 42%,#E6EEF770 66%,transparent 84%)}
+ .rc-story .story-beat{min-height:92svh;align-items:flex-end;justify-content:flex-start;padding:44svh 20px 64px;background:transparent}
  .rc-story .story-copy{width:100%;max-width:550px}
- .rc-story .story-copy h1,.rc-story .story-copy h2{font-size:clamp(30px,7.5vw,46px)}
+ .rc-story .story-copy h1,.rc-story .story-copy h2{font-size:clamp(30px,7.5vw,44px)}
  .rc-story .story-description{font-size:16px}
  .rc-story .story-actions{margin-top:22px}
  .rc-story .story-action{min-height:46px}
@@ -1142,5 +1158,5 @@ html[data-home-theme=light] .rc-story .story-rail button[aria-current="true"]{ba
 <script src="./assets/script-10-985b4e175cfc.js" defer></script>
 <script src="./assets/script-11-fdb29ec6df51.js" defer></script>
 <script src="./assets/script-12-7dd55be1abbc.js" defer></script>
-<script src="./assets/script-13-36a0d5d12eaf.js" defer></script>
+<script src="./assets/script-13-8e931774fe75.js" defer></script>
 </body></html>
