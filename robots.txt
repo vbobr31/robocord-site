@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robocord.site/sitemap.xml
