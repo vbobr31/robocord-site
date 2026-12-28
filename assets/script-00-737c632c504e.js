@@ -1,0 +1,2 @@
+
+setTimeout(function(){if(!document.documentElement.classList.contains('rc-loading'))return;document.documentElement.classList.remove('rc-loading');var p=document.querySelector('#rc-startup p'),a=document.querySelector('#rc-startup a');if(p)p.textContent='Не удалось полностью загрузить интерфейс. Проверьте соединение и обновите страницу.';if(a)a.hidden=false;var box=document.getElementById('rc-startup');if(box){box.style.position='static';box.style.minHeight='0';box.style.padding='16px';box.style.display='block';}},8000);
