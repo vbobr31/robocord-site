@@ -15,7 +15,7 @@ robocord.site, www.robocord.site {
         respond 404
     }
 
-    @site path / /index.html /favicon.ico /favicon.png /robots.txt /sitemap.xml /turnstile-challenge.html /assets/* /studio-assets/* /course-videos/*
+    @site path / /index.html /favicon.ico /favicon.png /robots.txt /sitemap.xml /turnstile-challenge.html /assets/* /studio-assets/* /course-videos/* /competition /competition/*
     handle @site {
         root * /srv/robocord/site
         file_server
