@@ -6801,6 +6801,14 @@ function createStudio(){
   let requestedSession=null;
   try{
    if(session){await session.end();return;}
+  if(BUILD==="app"&&window.rcVr&&/Win/i.test(navigator.platform||"")){
+   message("Открываем VR-мастерскую через OpenXR…");
+   const result=await window.rcVr.launch(exportState());
+   if(!result.ok){reportVRUnavailable("native-vr",result.error||"Не удалось открыть VR-мастерскую.");return;}
+   if(result.state)await importState(result.state);
+   message("VR-сеанс завершён. Сборка сохранена в мастерской.");
+   return;
+  }
    if(window.isSecureContext===false){reportVRUnavailable("insecure-context","Для входа в VR требуется защищённая страница HTTPS или доверенное приложение.");return;}
    if(!navigator.xr){
     reportVRUnavailable("api-missing",window.RC_HEADSET?"Браузер шлема не предоставляет WebXR. Откройте мастерскую во встроенном VR-браузере шлема.":/Mac/i.test(navigator.platform||"")?"В этом окне macOS отсутствует WebXR. Свяжите автономный шлем с мастерской через кнопку «Связать VR-шлем».":"В этом окне отсутствует WebXR. Используйте подключение автономного шлема через кнопку «Связать VR-шлем».");return;
@@ -7114,7 +7122,7 @@ function validateStudioFile(doc){
   const status=el('p',{role:'status','aria-live':'polite'}),connectionState=el('p',{role:'status','aria-live':'polite'}),actions=el('div',{class:'bar'});
   card.append(el('h2',{},'Подключение VR'),
    el('p',{},'Автономные шлемы с WebXR (Meta Quest, PICO и другие): откройте встроенный браузер шлема, перейдите на адрес ниже и введите код. Сборка с компьютера появится в шлеме автоматически.'),
-   el('p',{},'ПК-шлемы: включите среду OpenXR, предоставленную производителем шлема. Если её нет, используйте SteamVR. В браузере с поддержкой WebXR откройте мастерскую и нажмите «Войти в VR». Доступность проверяется автоматически.'),
+   el('p',{},'ПК-шлемы в Windows: запустите SteamVR или OpenXR-среду производителя, подключите шлем и нажмите «Войти в VR» в мастерской RoboCord. Сборка откроется локально внутри приложения без перехода на сайт.'),
    status,connectionState,actions);
   studio.ui.prepend(card);
   let link=null,credentials=null,recovery=null;
